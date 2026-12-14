@@ -1,0 +1,18 @@
+Artificial Intelligence Assignment Demonstration Document
+
+Ramaiah University of Applied Sciences is an institution that offers engineering programmes.
+The course title is Artificial Intelligence.
+The course code is AID201A.
+The assignment maximum marks are 15.
+The assignment submission date is 20th November 2026.
+Students must submit a neatly word processed report.
+The report must not exceed 6 pages.
+The system should accept a suitable document as input.
+The system constructs a Knowledge Base from extracted document information.
+The system answers user questions using information stored in the Knowledge Base.
+Natural Language Processing and Retrieval-Augmented Generation must not be used.
+Suitable techniques include knowledge representation, inference, rules, search, and reasoning.
+The assignment requires document processing and Knowledge Base construction.
+The assignment requires question processing and information retrieval.
+The assignment requires answer generation and evaluation.
+Students must submit code, documentation, explanations, and an IEEE-format report.

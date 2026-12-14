@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Document QA System</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📘</text></svg>" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/mammoth@1.8.0/mammoth.browser.min.js" defer></script>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <h1>📘 AI-Based Document Question Answering System</h1>
+      <p class="caption">Knowledge representation • Keyword search • Rule-based reasoning</p>
+      <p class="info">This educational prototype does not use NLP, embeddings, large language models, or RAG. Documents are processed entirely in your browser.</p>
+    </header>
+
+    <section class="card">
+      <h2>Upload a document</h2>
+      <div class="upload-row">
+        <label class="file">
+          <input id="file" type="file" accept=".pdf,.docx,.txt" />
+          <span>Choose PDF, DOCX, or TXT</span>
+        </label>
+        <button id="sample" class="secondary" type="button">Use sample document</button>
+      </div>
+      <p id="status" class="status" role="status"></p>
+    </section>
+
+    <p id="empty" class="muted">Upload a document to construct the Knowledge Base and enable question answering.</p>
+
+    <div id="workspace" class="grid" hidden>
+      <section class="card">
+        <h2>Ask a question</h2>
+        <form id="ask">
+          <input id="question" type="text" placeholder="What is the submission deadline?" autocomplete="off" />
+          <button type="submit">Find Answer</button>
+        </form>
+        <div id="result" hidden>
+          <h3>Answer</h3>
+          <p id="answer" class="answer"></p>
+          <p id="meta" class="muted small"></p>
+          <div id="evidence-wrap">
+            <h3>Supporting evidence</h3>
+            <ul id="evidence"></ul>
+          </div>
+        </div>
+      </section>
+
+      <aside class="card">
+        <h2>Knowledge Base</h2>
+        <div class="metrics">
+          <div><span class="label">Sentence records</span><span id="m-facts" class="value">0</span></div>
+          <div><span class="label">Source characters</span><span id="m-chars" class="value">0</span></div>
+        </div>
+        <details>
+          <summary>View stored facts</summary>
+          <ol id="facts"></ol>
+        </details>
+      </aside>
+    </div>
+
+    <footer>
+      <h2>Built-in evaluation</h2>
+      <p class="muted">Load the included sample document to try the example questions: “What is the course code?”, “How many maximum marks are there?”, “When is the submission date?”, “Which techniques are suitable?”</p>
+    </footer>
+  </main>
+</body>
+</html>
