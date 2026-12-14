@@ -1,0 +1,8 @@
+question,expected_phrase,predicted_answer,pass
+What is the course title?,Artificial Intelligence,The course title is Artificial Intelligence.,True
+What is the course code?,AID201A,The course code is AID201A.,True
+How many maximum marks are there?,15,The assignment maximum marks are 15.,True
+When is the submission date?,20th November 2026,The assignment submission date is 20th November 2026.,True
+How many pages can the report contain?,6 pages,The report must not exceed 6 pages.,True
+Which techniques are suitable?,knowledge representation,"Suitable techniques include knowledge representation, inference, rules, search, and reasoning.",True
+What must students submit?,"code, documentation",Students must submit a neatly word processed report.,True
